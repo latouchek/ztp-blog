@@ -1,5 +1,12 @@
 # GitOps Zero Touch Provisioning on a single KVM host
 
+> [!IMPORTANT]
+> **This repository has moved.** The GitOps ZTP guide now lives in
+> [assisted-installer-deepdive](https://github.com/latouchek/assisted-installer-deepdive), folder
+> [`ztp/`](https://github.com/latouchek/assisted-installer-deepdive/tree/main/ztp), next to the Assisted Installer guide
+> that installs its hub, with its whole history. This repository is archived and no longer updated:
+> Argo CD, the scripts and the skill `ztp-lab` use the new location.
+
 Zero Touch Provisioning (ZTP) installs and configures OpenShift clusters from Git. You describe a cluster
 in a YAML file, commit it, and a management cluster, the **hub**, does the rest: it powers on the server
 through its BMC, boots it on a discovery image, installs OpenShift, adds the new cluster to its fleet and
